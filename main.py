@@ -34,10 +34,10 @@ os.system("cls")
 dibujo.Dibujar()
 
 if Variables.puntaje_P1 >= 10:
-    print("¡Gana el jugador 1!")
+    print("¡Felicidades JUGADOR 1! Has ganado la partida. 🥳")
 
 elif Variables.puntaje_P2 >= 10:
-    print("¡Gana el jugador 2!")
+    print("¡Felicidades JUGADOR 2! Has ganado la partida. 🥳")
 
 else:
     print("Partida finalizada.")
