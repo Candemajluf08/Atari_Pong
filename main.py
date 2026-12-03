@@ -26,7 +26,7 @@ while Variables.puntaje_P1 < 10 and Variables.puntaje_P2 < 10:
     puntuacion.puntuacion()
 
     # Controlar la velocidad del juego
-    time.sleep(0.12)
+    time.sleep(0.05)
 
 
 # Mostrar resultado final
