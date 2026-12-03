@@ -3,7 +3,7 @@ import msvcrt
 
 def mover_paletas():
 
-    if msvcrt.kbhit():
+    while msvcrt.kbhit():
 
         tecla = msvcrt.getwch()
 
