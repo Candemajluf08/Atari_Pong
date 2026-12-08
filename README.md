@@ -25,8 +25,8 @@ Enlace a los videos de explicación del trabajo autónomo 2: https://drive.googl
 <br>* <ins>Actualización de la pantalla:</ins> permite visualizar el movimiento de los elementos del juego en tiempo real.
 <br>* <ins>Salir de la partida:</ins> permite abandonar la partida a voluntad de los jugadores presionando la tecla "Escape".
 
-**HRRAMIENTAS UTILIZADAS:**
-<br>**Python (versión 3.13):** lenguaje de programación utilizado para desarrollar el videojuego.
-<br>**Visual Studio Code:**
-<br>**RAPTOR:**
-<br>**GitHub:**
+**HERRAMIENTAS UTILIZADAS:**
+<br>- **Python (versión 3.13):** lenguaje de programación utilizado para desarrollar el videojuego.
+<br>- **Visual Studio Code:** editor de código utilizado durante el desarrollo.
+<br>- **RAPTOR:** herramienta utilizada para diseñar los diagramas de flujo y establecer la lógica del algoritmo antes de su implementación.
+<br>- **GitHub:** plataforma utilizada para almacenar el código fuente y registrar los avances del proyecto.
