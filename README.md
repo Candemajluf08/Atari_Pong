@@ -1,4 +1,4 @@
-## PROYECTO DE LÓGICA DE PROGRAMACIÓN
+## PROYECTO INTEGRADOR DE LA ASIGNATURA - Desarrollo de un videojuego inspirado en Atari Pong
 
 <ins>Alumna:</ins> Candela Martina Fernandez Majluf
 <br><ins>Institución:</ins> Universidad Internacional del Ecuador
