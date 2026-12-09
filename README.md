@@ -30,3 +30,7 @@ Enlace a los videos de explicación del trabajo autónomo 2: https://drive.googl
 <br>- **Visual Studio Code:** editor de código utilizado durante el desarrollo.
 <br>- **RAPTOR:** herramienta utilizada para diseñar los diagramas de flujo y establecer la lógica del algoritmo antes de su implementación.
 <br>- **GitHub:** plataforma utilizada para almacenar el código fuente y registrar los avances del proyecto.
+
+**LIMITACIONES:**
+<br>Durante el desarrollo del proyecto surgieron algunas limitaciones relacionadas con los conocimientos de programación adquiridos hasta el momento y las herramientas utilizadas. Inicialmente, se había planteado incorporar una interfaz gráfica, un menú principal y opciones para pausar, reanudar y reiniciar la partida. Sin embargo, se decidió reducir el alcance del proyecto y priorizar las funcionalidades esenciales del videojuego. Asimismo, el uso exclusivo de la terminal presentó ciertas dificultades relacionadas con la fluidez de las animaciones y la respuesta de los controles del teclado. A pesar de estas limitaciones, se logró desarrollar una versión funcional de Pong que cumple con su objetivo principal, dejando abiertas diversas posibilidades de mejora para futuras versiones.
+
