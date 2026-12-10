@@ -8,7 +8,6 @@
 <br><ins>Docente:</ins> Lilian Ramos
 <br><ins>Fecha:</ins> 13 de diciembre de 2026
 
-Enlace a los videos de explicación del trabajo autónomo 2: https://drive.google.com/drive/folders/1o-qr3VswjvsUX_qAZHpT2agiShazs1RY?usp=sharing
 
 **OBJETIVO DEL SISTEMA:**
 <br>El objetivo de este proyecto es desarrollar una versión del clásico videojuego Pong que funcione exclusivamente en la terminal de Python, sin utilizar interfaces gráficas ni librerías externas. El juego consiste en una partida entre dos jugadores (PvP), en la que cada uno controla una paleta y debe evitar que la pelota sobrepase su extremo de la cancha. El primer jugador en conseguir 10 puntos gana la partida. Mediante este proyecto se busca aplicar los conocimientos adquiridos en la asignatura de Fundamentos de la Programación, como el uso de variables, operadores lógicos, estructuras condicionales, bucles, funciones y estructuras de datos.
